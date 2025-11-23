@@ -1,0 +1,53 @@
+1. Entre na pasta server: 
+
+2. No arquivo .env coloque a API_KEY sem aspas como no exemplo: 
+    GEMINI_API_KEY=SUA_CHAVE_AQUI
+
+3. Baixar o instalador LTS em https://nodejs.org e instalar.​
+    No terminal:
+    node -v
+    npm -v
+
+4. Instalar o app “Expo Go” pela Play Store (Android) ou App Store (iOS).
+
+5. (Opcional) Expo CLI global:
+    No terminal:
+    npm install --global expo-cli
+
+6. Na pasta do server:
+    No terminal:
+    npm install
+    npm run dev   ou   npm start
+
+7. Com o terminal aberto e rodando o backend, abra um novo na raiz do projeto BTVAPP
+    No terminal:
+    npm install
+
+8. Descobrir o ip pelo terminal (escolher o no estilo 192.168.X.YY):
+    ip a | grep inet
+    
+9. Abrir o arquivo screens/ChatScreen.tsx e localizar a constante:
+    const API_BASE_URL = 'http://192.168.X.YY:3000'
+
+10. Substituir pelo IP da sua máquina:
+    const API_BASE_URL = 'http://SEU_IP_LOCAL:3000';
+
+11. Coloque no terminal:
+    npx expo start
+
+12. O comando vai abrir uma interface do Expo no navegador e mostrar um QR Code no terminal:
+    -Conectar o celular na mesma rede Wi‑Fi do computador.​
+
+    -Abrir o Expo Go e usar a opção de escanear QR Code para abrir o projeto.​
+
+    -Alternativamente, se estiver com um emulador Android/iOS configurado, dentro do terminal do Expo você pode pressionar:​
+
+    -a para abrir no Android Emulator.
+
+    -i para abrir no iOS Simulator.
+
+
+
+
+
+
